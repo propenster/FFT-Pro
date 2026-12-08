@@ -1,0 +1,19 @@
+{
+  "title": "FFT-Pro: Fast Fourier Transform for Biophysical Signal Profiles Enables Interpretable Eukaryotic Promoter Identification",
+  "upload_type": "software",
+  "description": "FFT-Pro is a lightweight, interpretable Python CLI for eukaryotic RNA polymerase II promoter calling and de novo TSS scanning based on multi-channel FFT cross-correlation, frequency-domain noise whitening, zonal Peak-to-Sidelobe Ratio (PSR), and SVD eigen-promoter profiles.",
+  "creators": [
+    {
+      "name": "Olusegun, Faith Emmanuel"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "bioinformatics",
+    "promoter identification",
+    "Fast Fourier Transform",
+    "genomic signal processing",
+    "DNA biophysics",
+    "matched filter"
+  ]
+}

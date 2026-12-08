@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fft-pro"
+version = "0.1.0"
+description = "FFT-Pro: Fast Fourier Transform cross-correlation of biophysical DNA signal profiles for interpretable eukaryotic promoter identification"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Faith Emmanuel Olusegun"}
+]
+requires-python = ">=3.9"
+keywords = [
+    "bioinformatics",
+    "genomics",
+    "promoter-prediction",
+    "fast-fourier-transform",
+    "genomic-signal-processing",
+    "cross-correlation",
+    "biophysics",
+    "tss",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.6"]
+dev = ["pytest>=7.0", "build>=1.0", "twine>=4.0"]
+
+[project.scripts]
+fft-pro = "fft_pro.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/propenster/FFT-Pro"
+Repository = "https://github.com/propenster/FFT-Pro"
+Issues = "https://github.com/propenster/FFT-Pro/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fft_pro = ["models/*.npz"]

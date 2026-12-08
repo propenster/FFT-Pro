@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run CLI smoke checks
+        run: |
+          fft-pro list-models
+          fft-pro predict --fasta test_data/sample_promoters_300bp.fa --model human_tata --bg dinuc_shuffle
+          fft-pro scan --fasta test_data/sample_chr22_20kb.fa --model human_tata --both-strands
+          fft-pro check-gtf --gtf test_data/sample_chr22_20kb.gtf --genome test_data/sample_chr22_20kb.fa --model human_tata

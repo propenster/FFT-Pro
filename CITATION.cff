@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use FFT-Pro in your research, please cite it using the metadata below."
+title: "FFT-Pro: Fast Fourier Transform for Biophysical Signal Profiles Enables Interpretable Eukaryotic Promoter Identification"
+type: software
+version: "0.1.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/propenster/FFT-Pro"
+authors:
+  - family-names: "Olusegun"
+    given-names: "Faith Emmanuel"
+keywords:
+  - bioinformatics
+  - promoter prediction
+  - fast Fourier transform
+  - genomic signal processing
+  - cross-correlation
+  - DNA biophysics

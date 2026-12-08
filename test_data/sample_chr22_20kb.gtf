@@ -1,0 +1,6 @@
+# Real hg38 chr22 20 kb sample GTF (exact EPDnew TSSs + 2 decoy 5'-truncated transcripts)
+chr22_sample_20kb	EPDnew	transcript	749	1249	.	+	.	gene_id "IGLL5_8"; transcript_id "IGLL5_8_tx"; gene_name "IGLL5_8";
+chr22_sample_20kb	EPDnew	transcript	12615	13115	.	+	.	gene_id "IGLL5_16"; transcript_id "IGLL5_16_tx"; gene_name "IGLL5_16";
+chr22_sample_20kb	EPDnew	transcript	18986	19486	.	+	.	gene_id "IGLL5_28"; transcript_id "IGLL5_28_tx"; gene_name "IGLL5_28";
+chr22_sample_20kb	Decoy	transcript	1200	1600	.	+	.	gene_id "DECOY_1"; transcript_id "DECOY_1_tx"; gene_name "DECOY_1";
+chr22_sample_20kb	Decoy	transcript	18500	18900	.	+	.	gene_id "DECOY_2"; transcript_id "DECOY_2_tx"; gene_name "DECOY_2";
