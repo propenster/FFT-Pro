@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyPI](https://img.shields.io/badge/PyPI-fft--pro-orange.svg)](#installation)
-[![DOI](https://img.shields.io/badge/Zenodo-DOI%20pending%20v0.1.0-lightgrey.svg)](#citation)
+[![DOI](https://zenodo.org/badge/github/1488515545.svg)](https://doi.org/10.5281/zenodo.24976318)
 
 ---
 
@@ -152,7 +152,8 @@ If you use **FFT-Pro** in your research, please cite this repository (see [CITAT
   title   = {FFT-Pro: Fast Fourier Transform for Biophysical Signal Profiles Enables Interpretable Eukaryotic Promoter Identification},
   year    = {2026},
   version = {0.1.0},
-  url     = {https://github.com/propenster/FFT-Pro}
+  doi     = {10.5281/zenodo.24976318},
+  url     = {https://doi.org/10.5281/zenodo.24976318}
 }
 ```
 

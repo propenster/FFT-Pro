@@ -4,6 +4,7 @@ title: "FFT-Pro: Fast Fourier Transform for Biophysical Signal Profiles Enables 
 type: software
 version: "0.1.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24976318"
 license: MIT
 repository-code: "https://github.com/propenster/FFT-Pro"
 authors:

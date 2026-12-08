@@ -50,6 +50,7 @@ fft-pro = "fft_pro.cli:main"
 Homepage = "https://github.com/propenster/FFT-Pro"
 Repository = "https://github.com/propenster/FFT-Pro"
 Issues = "https://github.com/propenster/FFT-Pro/issues"
+DOI = "https://doi.org/10.5281/zenodo.24976318"
 
 [tool.setuptools.packages.find]
 where = ["src"]
