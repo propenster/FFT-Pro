@@ -4,11 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
-[![PyPI](https://img.shields.io/badge/PyPI-fft--pro-orange.svg)](#installation)
 [![PyPI](https://img.shields.io/pypi/v/fft-pro.svg)](https://pypi.org/project/fft-pro/)
 [![Downloads](https://static.pepy.tech/badge/fft-pro)](https://pepy.tech/projects/fft-pro)
-[![DOI](https://zenodo.org/badge/github/1488515545.svg)](https://doi.org/10.5281/zenodo.24976318)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24976318.svg)](https://doi.org/10.5281/zenodo.24976318)
 ---
 
 ## Abstract
